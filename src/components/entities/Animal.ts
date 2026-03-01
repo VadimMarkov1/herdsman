@@ -1,7 +1,7 @@
 import { Character } from './Character';
 import { Yard } from './Yard';
-import {ResourceLoader} from "../сore/ResourceLoader";
 import {AssetType} from "../type/AssetType";
+import {ResourceLoader} from "../core/ResourceLoader";
 
 enum PatrolType {
     Horizontal = "horizontal",

@@ -1,7 +1,7 @@
 import { Application } from 'pixi.js';
 import {Character} from "./Character";
-import {ResourceLoader} from "../сore/ResourceLoader";
 import {AssetType} from "../type/AssetType";
+import {ResourceLoader} from "../core/ResourceLoader";
 
 export class Herdsman extends Character {
     private targetPos: { x: number; y: number } | null = null;

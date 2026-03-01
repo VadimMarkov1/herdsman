@@ -1,6 +1,6 @@
 import { Application } from 'pixi.js';
-import {ResourceLoader} from "./components/сore/ResourceLoader";
-import {Game} from "./components/сore/Game";
+import {ResourceLoader} from "./components/core/ResourceLoader";
+import {Game} from "./components/core/Game";
 
 const app = new Application();
 

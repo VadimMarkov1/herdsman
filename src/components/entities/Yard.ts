@@ -1,8 +1,8 @@
 import {Application, Sprite, Rectangle, Container} from 'pixi.js';
-import {ResourceLoader} from "../сore/ResourceLoader";
 import {AssetType} from "../type/AssetType";
 import {Animal} from "./Animal";
 import {PositionType} from "../type/PositionType";
+import {ResourceLoader} from "../core/ResourceLoader";
 
 export class Yard  extends Sprite {
     private innerArea: Rectangle;

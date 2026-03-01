@@ -1,6 +1,6 @@
 import { Application, Sprite } from 'pixi.js';
-import {ResourceLoader} from "../сore/ResourceLoader";
 import {AssetType} from "../type/AssetType";
+import {ResourceLoader} from "../core/ResourceLoader";
 
 export class BackGround {
     private readonly sprite: Sprite;
